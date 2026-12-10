@@ -1,6 +1,6 @@
 {
   "dealership": "Smithers Toyota",
-  "generated_at": "2026-11-18T20:40:14",
+  "generated_at": "2026-12-10T15:15:07",
   "vehicle_count": 50,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -9,7 +9,9 @@
       "name": "2017NissanPathfinder",
       "vin": "5N1DR2MM6HC614721",
       "url": "https://willyml1979-dotcom.github.io/smithers-toyota-mirror/used/12eff49d4fad.html",
-      "condition": "used"
+      "condition": "used",
+      "price": 15510.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2017SubaruForester",
@@ -39,26 +41,30 @@
       "name": "2019ToyotaC-HRToyota Certified Used",
       "vin": "JTNKHMBX1K1035027",
       "url": "https://willyml1979-dotcom.github.io/smithers-toyota-mirror/used/ff53476413bf.html",
-      "condition": "used"
+      "condition": "used",
+      "price": 20008.0,
+      "price_currency": "CAD"
     },
     {
-      "name": "2019ToyotaRAV4",
+      "name": "2019ToyotaRAV4Toyota Certified Used",
       "vin": "2T3R1RFV2KC049194",
       "url": "https://willyml1979-dotcom.github.io/smithers-toyota-mirror/used/aaafa71c296e.html",
-      "condition": "used"
-    },
-    {
-      "name": "2019ToyotaTacoma",
-      "vin": "5TFDZ5BN1KX045309",
-      "url": "https://willyml1979-dotcom.github.io/smithers-toyota-mirror/used/8c439406347c.html",
       "condition": "used",
-      "price": 37730.0,
+      "price": 27008.0,
       "price_currency": "CAD"
     },
     {
       "name": "2020BMWX3",
       "vin": "5UXTY5C0XL9D48839",
       "url": "https://willyml1979-dotcom.github.io/smithers-toyota-mirror/used/bc08a28941c8.html",
+      "condition": "used",
+      "price": 30008.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020ToyotaTacomaToyota Certified Used",
+      "vin": "5TFDZ5BN9LX049299",
+      "url": "https://willyml1979-dotcom.github.io/smithers-toyota-mirror/used/ccfe1674e752.html",
       "condition": "used"
     },
     {
@@ -94,14 +100,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024ToyotaGrand Highlander",
-      "vin": "5TDACAB5XRS023371",
-      "url": "https://willyml1979-dotcom.github.io/smithers-toyota-mirror/used/92b556b0c4e9.html",
-      "condition": "used",
-      "price": 63198.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024ToyotaRAV4Toyota Certified Used",
       "vin": "2T3B1RFV5RC416553",
       "url": "https://willyml1979-dotcom.github.io/smithers-toyota-mirror/used/b56db3b746e2.html",
@@ -110,11 +108,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024ToyotaRAV4Toyota Certified Used",
-      "vin": "2T3B1RFV8RC486919",
-      "url": "https://willyml1979-dotcom.github.io/smithers-toyota-mirror/used/3915f1418864.html",
+      "name": "2024ToyotaRAV4",
+      "vin": "2T3B1RFV8RC433203",
+      "url": "https://willyml1979-dotcom.github.io/smithers-toyota-mirror/used/a8f03506bd61.html",
       "condition": "used",
-      "price": 36182.0,
+      "price": 36008.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025ToyotaTundra",
+      "vin": "5TFWA5EC0SX042654",
+      "url": "https://willyml1979-dotcom.github.io/smithers-toyota-mirror/used/9c4753f87ca2.html",
+      "condition": "used",
+      "price": 67008.0,
       "price_currency": "CAD"
     },
     {
